@@ -837,6 +837,9 @@ html,body{max-width:100%;overflow-x:hidden}
 /* ===== 卡牌固定規格 v7（2026-11-27 軒哥：圖片拉大到 72%、下方框收窄，參照 MTG） =====
    卡牌 2:3 不變（150cqw 高）｜圖片 108cqw = 72%｜標題 10｜類型 6｜文字 19｜數值 7 */
 .tcard.v4{width:340px!important;height:510px!important;aspect-ratio:2/3!important}
+/* Sean 2026-11-28 修復：detail 彈窗左欄僅 300px，v7 固定 340px 會溢出蓋住右欄文字（軒哥回報）。
+   讓詳情卡響應容器寬；內部皆為 cqw，縮放後比例設計不變。mp-slot 等其他場景不受影響。 */
+.cwrap .tcard.v4{width:100%!important;height:auto!important}
 .tcard.v4 .vart{flex:0 0 117cqw!important;height:117cqw!important;max-height:117cqw!important;aspect-ratio:auto!important;margin:0!important;border-radius:3.2cqw 3.2cqw 0 0!important}
 .tcard.v4 .vart img,.tcard.v4 .vart .ph{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 25%!important}
 .tcard.v4 .vnb{flex:0 0 9cqw!important;min-height:9cqw!important;max-height:9cqw!important;padding:0 2.6cqw!important}
