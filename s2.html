@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>第二季 信長之野望｜卡牌資料｜萬象傳奇錄</title>
+<meta name="description" content="萬象傳奇錄第二季「信長之野望」卡牌資料總表，2352 張人物卡，可依稀有度、勢力、地區、五行、出身分類瀏覽。第二季尚未開放，卡牌資料搶先看。">
+<meta name="keywords" content="萬象傳奇錄,MYRIAD LEGENDS,信長之野望,戰國,卡牌資料">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Cinzel+Decorative:wght@900&family=Noto+Serif+TC:wght@400;600;700&display=swap">
+<style>
+:root{
+color-scheme:dark;
+--bg:#0b0a0d; --bg2:#121016; --panel:#17141b; --panel2:#1f1a24; --line:#2c2532; --line2:#3b3242;
+--ink:#efe6d6; --muted:#9a8f9e; --gold:#e3b866; --gold2:#f5d995; --cin:#c8402c; --jade:#5fb39a;
+--rC:#cfc4ae; --rUC:#c9d4e6; --rR:#5fd18f; --rSR:#5aa7ff; --rSSR:#ff6b6b; --rUR:#ffd24a; --rEXR:#c58cff;
+--f-disp:"LXGW WenKai TC","BiauKai","DFKai-SB","STKaiti","KaiTi",serif; --f-body:"Noto Serif TC","Noto Serif SC","Songti TC","PMingLiU",serif;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6;margin:0}
+button,input,select{font-family:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+a{color:var(--gold);text-decoration:none}
+a:hover{color:var(--gold2)}
+.top{position:sticky;top:0;z-index:8;background:rgba(11,10,13,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.topin{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;flex-wrap:wrap}
+.brand{font-family:var(--f-disp);font-size:20px;font-weight:700;color:var(--gold);letter-spacing:1px}
+.brand small{display:block;font-family:"Cinzel Decorative",serif;font-size:9px;color:var(--muted);letter-spacing:3px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.nav a{font-size:13px;font-weight:700;padding:7px 13px;border:1px solid var(--line2);border-radius:8px;background:var(--panel)}
+.nav a:hover{border-color:var(--gold);color:var(--gold2)}
+.nav a.cur{background:var(--gold);color:#231504;border-color:var(--gold2)}
+main{max-width:1200px;margin:0 auto;padding:24px 16px 60px}
+.hero{text-align:center;padding:34px 16px 26px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(227,184,102,.14),transparent 62%);pointer-events:none}
+.hero-in{position:relative;z-index:1}
+.kicker{display:inline-block;font-size:11px;letter-spacing:4px;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:5px 16px;margin-bottom:14px}
+.hero h1{font-family:var(--f-disp);font-size:42px;font-weight:700;letter-spacing:3px;margin:0 0 4px;color:var(--ink)}
+.hero h1 span{color:var(--gold)}
+.hero .en{font-family:"Cinzel Decorative",serif;font-size:13px;letter-spacing:6px;color:var(--muted);margin-bottom:18px}
+.locked{display:inline-flex;align-items:center;gap:9px;background:rgba(227,184,102,.1);border:1px solid var(--gold);border-radius:999px;padding:8px 20px;color:var(--gold);font-weight:700;letter-spacing:1px}
+.locked .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero p{max-width:660px;margin:16px auto 0;color:var(--muted);font-size:14px}
+h2{font-family:var(--f-disp);font-size:26px;color:var(--gold);margin:0 0 6px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:24px;background:var(--cin);border-radius:2px}
+.section{margin:34px 0 44px}
+.lead{color:var(--muted);font-size:14px;margin:10px 0 20px}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.stat{flex:1;min-width:130px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 17px}
+.stat b{display:block;font-size:26px;color:var(--gold);font-variant-numeric:tabular-nums;font-family:Georgia,serif}
+.stat span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card .tag{font-size:11px;font-weight:700;letter-spacing:2px;color:#231504;background:var(--gold);border-radius:999px;padding:2px 11px}
+.card h3{font-family:var(--f-disp);font-size:18px;color:var(--gold2);margin:10px 0 7px}
+.card p{font-size:13px;color:var(--muted)}
+.dist{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.dist h4{font-size:13px;color:var(--gold);margin-bottom:13px}
+.dist .drow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.dist .drow:last-child{margin-bottom:0}
+.dist .dlab{font-size:12px;font-weight:700;color:var(--muted);min-width:48px}
+.dist .dv{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line2);color:var(--ink)}
+.dist .dv b{color:var(--gold);margin-right:4px}
+.dist button.dv:hover{border-color:var(--gold);background:rgba(227,184,102,.1)}
+.dist button.dv.on{background:var(--gold);border-color:var(--gold2);color:#231504}
+.dist button.dv.on b{color:#7c4a03}
+.ctrl{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+.ctrl-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:9px}
+.ctrl-row:last-child{margin-bottom:0}
+.ctrl label{font-size:12px;font-weight:700;color:var(--muted);min-width:44px}
+select,input[type=text]{font-family:inherit;font-size:13px;padding:8px 11px;border:1px solid var(--line2);border-radius:8px;background:var(--bg2);color:var(--ink)}
+input[type=text]{flex:1;min-width:170px}
+.chip{font-family:inherit;font-size:12px;font-weight:700;padding:7px 14px;border:1px solid var(--line2);border-radius:999px;background:var(--bg2);color:var(--ink)}
+.chip:hover{border-color:var(--gold)}
+.chip.on{background:var(--gold);color:#231504;border-color:var(--gold2)}
+.count{font-size:13px;color:var(--muted);margin-bottom:10px}
+.count b{color:var(--gold);font-size:17px;font-family:Georgia,serif}
+.tblwrap{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:70vh}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:900px}
+thead th{position:sticky;top:0;background:var(--panel2);color:var(--gold);padding:11px 9px;text-align:left;font-size:12px;white-space:nowrap;z-index:1;border-bottom:1px solid var(--line2)}
+thead th button{background:none;border:0;color:var(--gold);font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;padding:0}
+thead th button:hover{color:var(--gold2)}
+tbody td{padding:9px;border-bottom:1px solid var(--line);white-space:nowrap}
+tbody tr:hover{background:rgba(227,184,102,.07)}
+.nm{font-weight:700;color:var(--gold2)}
+.rb{font-weight:900;font-family:Georgia,serif}
+.r-C{color:var(--rC)}.r-UC{color:var(--rUC)}.r-R{color:var(--rR)}.r-SR{color:var(--rSR)}.r-SSR{color:var(--rSSR)}.r-UR{color:var(--rUR)}.r-EXR{color:var(--rEXR)}
+.el{font-size:12px;font-weight:700}
+.el-木{color:#6fbf73}.el-火{color:#ff7a45}.el-土{color:#c9974f}.el-金{color:#d9d2b8}.el-水{color:#5aa7ff}.el-無{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums;text-align:right;font-family:Georgia,serif}
+.detail-btn{font-family:inherit;font-size:12px;font-weight:700;padding:5px 11px;border:1px solid var(--gold);border-radius:8px;background:transparent;color:var(--gold)}
+.detail-btn:hover{background:var(--gold);color:#231504}
+.note{font-size:12px;color:var(--muted);margin-top:13px;line-height:1.8}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:16px}
+.pager button{font-family:inherit;font-size:12px;font-weight:700;padding:7px 13px;border:1px solid var(--line2);border-radius:8px;background:var(--panel);color:var(--gold)}
+.pager button:disabled{opacity:.35;cursor:not-allowed}
+.pager button.cur{background:var(--gold);color:#231504;border-color:var(--gold2)}
+.pager span{font-size:12px;color:var(--muted)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.76);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
+.ov.open{display:flex}
+.modal{background:var(--panel);border:1px solid var(--gold);border-radius:14px;max-width:720px;width:100%;max-height:88vh;overflow:auto;box-shadow:0 20px 70px rgba(0,0,0,.7)}
+.modal-hd{background:linear-gradient(135deg,#010133,#123a7a);padding:18px 22px;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;border-bottom:1px solid var(--gold)}
+.modal-hd h3{font-family:var(--f-disp);font-size:24px;color:var(--gold2);margin:0}
+.modal-hd .cid{font-size:11px;color:rgba(255,255,255,.65);font-family:ui-monospace,Menlo,monospace;margin-top:4px}
+.modal-x{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;width:34px;height:34px;font-size:20px;cursor:pointer;flex:none}
+.modal-x:hover{background:rgba(255,255,255,.15)}
+.modal-bd{padding:20px 22px}
+.m-lock{display:inline-block;font-size:11px;font-weight:800;color:#231504;background:var(--gold);border-radius:999px;padding:4px 14px;margin-bottom:14px}
+.m-art{width:100%;aspect-ratio:1;background:repeating-linear-gradient(45deg,#121016,#121016 12px,#1a1720 12px,#1a1720 24px);border:1px dashed var(--line2);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:14px;font-weight:700;margin-bottom:16px}
+.m-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:16px}
+.m-cell{background:var(--bg2);border:1px solid var(--line);border-radius:9px;padding:9px 12px}
+.m-cell b{display:block;font-size:17px;color:var(--gold2);font-family:Georgia,serif;font-variant-numeric:tabular-nums}
+.m-cell span{font-size:11px;color:var(--muted)}
+.m-sec{margin-top:14px}
+.m-sec h4{font-size:13px;color:var(--gold);border-bottom:1px solid var(--line2);padding-bottom:5px;margin-bottom:8px}
+.m-sec p{font-size:13px;line-height:1.8}
+.m-tags{display:flex;gap:6px;flex-wrap:wrap}
+.m-tags span{font-size:12px;background:rgba(227,184,102,.12);color:var(--gold2);border:1px solid var(--line2);border-radius:6px;padding:3px 9px}
+.pending{color:var(--gold);font-style:italic}
+.foot{text-align:center;font-size:12px;color:var(--muted);padding:22px 16px 36px;border-top:1px solid var(--line)}
+@media(max-width:640px){.hero h1{font-size:30px}h2{font-size:22px}.stat b{font-size:22px}.m-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+<div class="brand">萬象傳奇錄<small>MYRIAD LEGENDS · SEASON 2</small></div>
+<nav class="nav">
+<a href="index.html">← 返回第一季遊戲</a>
+<a href="https://seanown.org/mylegends-s2.html" target="_blank" rel="noopener">中文官網介紹 ↗</a>
+<a href="#cards" class="cur">卡牌資料</a>
+</nav>
+</div></header>
+
+<div class="hero"><div class="hero-in">
+<div class="kicker">第二季 · 信長之野望</div>
+<h1>信長之野望 <span>NOBUNAGA</span></h1>
+<div class="en">SEASON 2 · SENGOKU</div>
+<div class="locked"><span class="dot"></span>第二季尚未開放 · 卡牌資料搶先看</div>
+<p>《萬象傳奇錄》第二季以日本戰國為背景，收錄 2352 張人物卡，按勢力、地區、五行與出身分類。本頁為卡牌資料總表，供公開瀏覽與核對；卡牌圖片將於後續逐張對應。</p>
+</div></div>
+
+<main>
+<section class="section">
+<h2>本季概覽</h2>
+<p class="lead">第二季為純人物卡池；武器、寶物、鎧甲、坐騎等器物卡列入後續規劃。</p>
+<div class="stats">
+<div class="stat"><b>2352</b><span>人物卡總數</span></div>
+<div class="stat"><b>7</b><span>稀有度層級</span></div>
+<div class="stat"><b>40</b><span>勢力</span></div>
+<div class="stat"><b>15</b><span>地區</span></div>
+<div class="stat"><b>2341</b><span>已附簡介</span></div>
+</div>
+<div class="grid">
+<div class="card"><span class="tag">狀態</span><h3>尚未開放</h3><p>第二季開放時間由本方另行宣布。在此之前，所有卡牌維持鎖定，不納入任何收集機制。</p></div>
+<div class="card"><span class="tag">考據</span><h3>戰國人物</h3><p>卡片以日本戰國真實人物為主，涵蓋織田、德川、豐臣、伊達、島津等勢力，附所屬國、出身與登場年等資料。</p></div>
+<div class="card"><span class="tag">圖片</span><h3>待逐張對應</h3><p>大頭圖已備妥 2350 張，將於後續逐張對應至本站展示位。目前詳情頁圖片位留空標示「待對應」。</p></div>
+</div>
+</section>
+
+<section class="section" id="cards">
+<h2>卡牌資料總表</h2>
+<p class="lead">全部 2352 張卡一目了然。點分布標籤或下方篩選器瀏覽，點「詳情」查看完整資料。</p>
+<div class="dist" id="dist"></div>
+<div class="ctrl">
+<div class="ctrl-row">
+<label>稀有度</label><select id="f-rare"><option value="">全部</option></select>
+<label>勢力</label><select id="f-fac"><option value="">全部</option></select>
+<label>地區</label><select id="f-grp"><option value="">全部</option></select>
+<label>五行</label><select id="f-el"><option value="">全部</option></select>
+<label>出身</label><select id="f-origin"><option value="">全部</option></select>
+</div>
+<div class="ctrl-row">
+<input type="text" id="f-q" placeholder="搜尋卡名…">
+<button class="chip" id="c-reset">重設篩選</button>
+</div>
+</div>
+<div class="count" id="count"></div>
+<div class="tblwrap">
+<table>
+<thead><tr>
+<th><button data-sort="i">#</button></th>
+<th><button data-sort="name">卡名</button></th>
+<th><button data-sort="rare">稀有度</button></th>
+<th><button data-sort="fac">勢力</button></th>
+<th><button data-sort="grp">地區</button></th>
+<th><button data-sort="el">五行</button></th>
+<th><button data-sort="origin">出身</button></th>
+<th><button data-sort="atk">ATK</button></th>
+<th><button data-sort="def">DEF</button></th>
+<th>詳情</th>
+</tr></thead>
+<tbody id="tb"></tbody>
+</table>
+</div>
+<div class="pager" id="pager"></div>
+<p class="note">本表為《萬象傳奇錄》第二季「信長之野望」卡牌資料總表，資料更新至 2026-11-29。11 條人物簡介待外部來源補證，狀態標「待補」；2 張歷史懸空分身無圖；135 張「眾頭領」為占位卡，無所屬國、信仰與登場年。卡牌圖片將於後續逐張對應。</p>
+</section>
+</main>
+
+<div class="foot">© 2026 翁振軒 Sean Own · <a href="https://seanown.org/">seanown.org</a> · <a href="https://mylegends.org/">mylegends.org</a></div>
+
+<div class="ov" id="ov"><div class="modal">
+<div class="modal-hd"><div><h3 id="m-name"></h3><div class="cid" id="m-cid"></div></div><button class="modal-x" id="m-x">×</button></div>
+<div class="modal-bd" id="m-bd"></div>
+</div></div>
+
+<script src="s2-data.js"></script>
+<script>
+const RARE=['EXR','UR','SSR','SR','R','UC','C'];
+const EL=['木','火','土','金','水','無所屬'];
+const $=s=>document.querySelector(s);
+let sortKey=null,sortDir=1,page=1,PAGE=50,cur=[];
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function fill(sel,arr){const e=$(sel);arr.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;e.appendChild(o)})}
+const uniq=idx=>[...new Set(S2.map(r=>r[idx]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+fill('#f-rare',RARE);fill('#f-fac',uniq(3));fill('#f-grp',uniq(4));fill('#f-el',EL);fill('#f-origin',uniq(6));
+let dimPick={};
+function distBlock(){
+  const groups=[['稀有度','rare',RARE,2],['五行','el',EL,5],['出身','origin',uniq(6),6],['勢力','fac',uniq(3),3],['地區','grp',uniq(4),4]];
+  const html=groups.map(function(g){
+    const lab=g[0],dim=g[1],keys=g[2],idx=g[3],counts={};
+    S2.forEach(r=>{const v=r[idx]||'—';counts[v]=(counts[v]||0)+1});
+    const cell=k=>'<button type="button" class="dv'+(dimPick[dim]===k?' on':'')+'" data-dim="'+dim+'" data-val="'+esc(k)+'"><b>'+counts[k]+'</b>'+esc(k)+'</button>';
+    const main=keys.filter(k=>counts[k]).map(cell).join('');
+    const rest=Object.keys(counts).filter(k=>keys.indexOf(k)<0).sort((a,b)=>counts[b]-counts[a]).map(cell).join('');
+    return '<div class="drow"><span class="dlab">'+lab+'</span>'+main+rest+'</div>';
+  }).join('');
+  const d=$('#dist');d.innerHTML='<h4>卡池分布（共 '+S2.length+' 張）· 點標籤直接篩選，再點一次取消</h4>'+html;
+  d.querySelectorAll('button.dv').forEach(b=>b.onclick=()=>pickDim(b));
+}
+function pickDim(b){
+  const dim=b.dataset.dim,val=b.dataset.val,was=dimPick[dim]===val;
+  ['#f-rare','#f-fac','#f-grp','#f-el','#f-origin'].forEach(s=>$(s).value='');dimPick={};
+  if(!was){dimPick[dim]=val;const map={rare:'#f-rare',fac:'#f-fac',grp:'#f-grp',el:'#f-el',origin:'#f-origin'};$(map[dim]).value=val}
+  page=1;distBlock();render();
+}
+function filtered(){
+  const r=$('#f-rare').value,f=$('#f-fac').value,g=$('#f-grp').value,e=$('#f-el').value,o=$('#f-origin').value,q=$('#f-q').value.trim();
+  let rows=S2.filter(x=>(!r||x[2]===r)&&(!f||x[3]===f)&&(!g||x[4]===g)&&(!e||x[5]===e)&&(!o||x[6]===o)&&(!q||x[1].includes(q)));
+  if(sortKey){
+    const idx={i:0,name:1,rare:2,fac:3,grp:4,el:5,origin:6,atk:7,def:8}[sortKey];
+    rows=rows.slice().sort((a,b)=>{let x=a[idx],y=b[idx];
+      if(sortKey==='rare'){x=RARE.indexOf(x);y=RARE.indexOf(y)}
+      if(sortKey==='i'||sortKey==='atk'||sortKey==='def'){x=+x;y=+y}
+      return (x<y?-1:x>y?1:0)*sortDir||a[1].localeCompare(b[1],'zh-Hant');
+    });
+  }
+  return rows;
+}
+function elBadge(v){return '<span class="el el-'+(EL.includes(v)?v:'無')+'">'+esc(v||'—')+'</span>'}
+function render(){
+  const rows=filtered();cur=rows;
+  $('#count').innerHTML='符合 <b>'+rows.length+'</b> 張（共 '+S2.length+' 張）';
+  const total=Math.max(1,Math.ceil(rows.length/PAGE));if(page>total)page=total;
+  const slice=rows.slice((page-1)*PAGE,page*PAGE);
+  $('#tb').innerHTML=slice.map((c,n)=>{
+    const i=(page-1)*PAGE+n+1;
+    return '<tr><td>'+i+'</td><td><span class="nm">'+esc(c[1])+'</span></td><td><span class="rb r-'+c[2]+'">'+c[2]+'</span></td><td>'+esc(c[3]||'—')+'</td><td>'+esc(c[4]||'—')+'</td><td>'+elBadge(c[5])+'</td><td>'+esc(c[6]||'—')+'</td><td class="num">'+c[7].toLocaleString()+'</td><td class="num">'+c[8].toLocaleString()+'</td><td><button class="detail-btn" data-i="'+c[0]+'">詳情</button></td></tr>';
+  }).join('')||'<tr><td colspan="10" style="text-align:center;padding:30px;color:#9a8f9e">沒有符合條件的卡牌</td></tr>';
+  $('#tb').querySelectorAll('.detail-btn').forEach(b=>b.onclick=()=>openDetail(b.dataset.i));
+  let pg='<button '+(page<=1?'disabled':'')+' data-p="'+(page-1)+'">← 上一頁</button><span>第 '+page+' / '+total+' 頁</span><button '+(page>=total?'disabled':'')+' data-p="'+(page+1)+'">下一頁 →</button>';
+  $('#pager').innerHTML=pg;
+  $('#pager').querySelectorAll('button[data-p]').forEach(b=>b.onclick=()=>{if(b.disabled)return;page=+b.dataset.p;render();window.scrollTo({top:$('#cards').offsetTop-20,behavior:'smooth'})});
+}
+function openDetail(cid){
+  const c=S2.find(x=>x[0]===cid);if(!c)return;
+  $('#m-name').textContent=c[1];$('#m-cid').textContent=c[0];
+  const intro=c[14]?('<p>'+esc(c[14])+'</p>'):'<p class="pending">簡介待補。</p>';
+  const traits=c[18]?c[18].split(' ').filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join(''):'—';
+  $('#m-bd').innerHTML=
+    '<div class="m-lock">第二季尚未開放 · 卡牌資料預覽</div>'+
+    '<div class="m-art">圖片待對應</div>'+
+    '<div class="m-grid">'+
+      '<div class="m-cell"><b>'+c[2]+'</b><span>稀有度</span></div>'+
+      '<div class="m-cell"><b>'+esc(c[3]||'—')+'</b><span>勢力</span></div>'+
+      '<div class="m-cell"><b>'+esc(c[4]||'—')+'</b><span>地區</span></div>'+
+      '<div class="m-cell"><b>'+elBadge(c[5])+'</b><span>五行</span></div>'+
+      '<div class="m-cell"><b>'+c[7].toLocaleString()+'</b><span>ATK</span></div>'+
+      '<div class="m-cell"><b>'+c[8].toLocaleString()+'</b><span>DEF</span></div>'+
+    '</div>'+
+    '<div class="m-grid">'+
+      '<div class="m-cell"><b>'+(c[9]||'—')+'</b><span>統率</span></div>'+
+      '<div class="m-cell"><b>'+(c[10]||'—')+'</b><span>武勇</span></div>'+
+      '<div class="m-cell"><b>'+(c[11]||'—')+'</b><span>智略</span></div>'+
+      '<div class="m-cell"><b>'+(c[12]||'—')+'</b><span>政務</span></div>'+
+      '<div class="m-cell"><b>'+(c[13]||'—')+'</b><span>合計</span></div>'+
+      '<div class="m-cell"><b>'+esc(c[16]||'—')+'</b><span>所屬國</span></div>'+
+    '</div>'+
+    '<div class="m-sec"><h4>人物簡介</h4>'+intro+'</div>'+
+    '<div class="m-sec"><h4>基本資料</h4><p>出身：'+esc(c[6]||'—')+'　信仰：'+esc(c[17]||'—')+'　性別：'+esc(c[22]||'—')+'　登場年：'+esc(c[21]||'—')+'　主義：'+esc(c[19]||'—')+'　野心：'+esc(c[20]||'—')+'</p></div>'+
+    '<div class="m-sec"><h4>特性</h4><div class="m-tags">'+traits+'</div></div>';
+  $('#ov').classList.add('open');
+}
+$('#m-x').onclick=()=>$('#ov').classList.remove('open');
+$('#ov').onclick=e=>{if(e.target===$('#ov'))$('#ov').classList.remove('open')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#ov').classList.remove('open')});
+['#f-rare','#f-fac','#f-grp','#f-el','#f-origin'].forEach(s=>$(s).onchange=()=>{page=1;distBlock();render()});
+$('#f-q').oninput=()=>{page=1;render()};
+$('#c-reset').onclick=()=>{['#f-rare','#f-fac','#f-grp','#f-el','#f-origin'].forEach(s=>$(s).value='');$('#f-q').value='';dimPick={};page=1;sortKey=null;distBlock();render()};
+document.querySelectorAll('thead button').forEach(b=>b.onclick=()=>{const k=b.dataset.sort;sortDir=(sortKey===k)?-sortDir:1;sortKey=k;page=1;render()});
+distBlock();render();
+</script>
+</body>
+</html>
