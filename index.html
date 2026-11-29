@@ -516,8 +516,10 @@ a.tag{text-decoration:none}
 .tcard.v4 .vpt i{font:700 2.6cqw Georgia,serif;font-style:normal;letter-spacing:.08em;margin-right:.6cqw;opacity:.75}
 .tcard.v4 .vpt em{font-style:normal;opacity:.5}
 .tcard.v4 .vcl{position:relative;z-index:2;display:flex;align-items:center;gap:1.6cqw;margin:0 1cqw;font-size:2.8cqw;color:#fffd;text-shadow:0 1px 2px #000}
-.tcard.v4 .vcl .cl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tcard.v4 .vcl .cl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
 .tcard.v4 .vcl .cl b{font-weight:800;color:#fff}
+/* Sean 2026-11-29：全卡單一編號——左下 #NNNNN，版權右側，i 最右 */
+.tcard.v4 .vcl .cno{flex:none;font-family:Georgia,serif;font-weight:800;letter-spacing:.02em;color:inherit}
 .tcard.v4 .vcl a{flex:none;font-size:3.1cqw;font-weight:700;color:#fff;text-decoration:none;padding:.2cqw 2cqw;border-radius:99px;background:#0007;border:.3cqw solid #fff9}
 .tcard.v4 .in.eb-金 .vcl,.tcard.v4 .in.rc-神 .vcl,.tcard.v4 .in.eb-none:not(.rc-魔) .vcl{color:#1a1206;text-shadow:none}.tcard.v4 .in.eb-金 .vcl .cl b,.tcard.v4 .in.rc-神 .vcl .cl b,.tcard.v4 .in.eb-none:not(.rc-魔) .vcl .cl b{color:#000}
 .tcard.v4 .vtl .rbadge svg{width:70%!important;height:70%!important}
@@ -839,7 +841,9 @@ html,body{max-width:100%;overflow-x:hidden}
 .tcard.v4{width:340px!important;height:510px!important;aspect-ratio:2/3!important}
 /* Sean 2026-11-28 修復：detail 彈窗左欄僅 300px，v7 固定 340px 會溢出蓋住右欄文字（軒哥回報）。
    讓詳情卡響應容器寬；內部皆為 cqw，縮放後比例設計不變。mp-slot 等其他場景不受影響。 */
-.cwrap .tcard.v4{width:100%!important;height:auto!important}
+.cwrap .tcard.v4{width:100%!important;height:auto!important;aspect-ratio:auto!important}
+/* Sean 2026-11-29：詳情卡內容（含左下編號＋版權列）需要完整高度，不能被 2:3 算出的固定高裁切 */
+.cwrap .tcard.v4 .in{overflow:visible!important}
 .tcard.v4 .vart{flex:0 0 117cqw!important;height:117cqw!important;max-height:117cqw!important;aspect-ratio:auto!important;margin:0!important;border-radius:3.2cqw 3.2cqw 0 0!important}
 .tcard.v4 .vart img,.tcard.v4 .vart .ph{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 25%!important}
 .tcard.v4 .vnb{flex:0 0 9cqw!important;min-height:9cqw!important;max-height:9cqw!important;padding:0 2.6cqw!important}
@@ -1418,12 +1422,12 @@ function bigCardHTML(c,isNew){
   const rc=(c.r==='神'||c.r==='魔')?' rc-'+c.r:'';
   const tl=[...dx(c)].length+(ls?45:0),sz=tl<=70?' short':tl<=110?' mid':'';
   return `<div class="tcard v4${sz} r-${c.y}" style="--rc:var(--r${c.y})"><div class="in eb-${c.e||'none'}${rc}">
-   <div class="vnb"><span class="vn">${esc(nm(c))}</span>${c.r?`<span class="vrc" title="${esc(T('race_icon')||'種族圖示')}：${esc(raceName(c.r))}">${raceBadge(c.r,30)}</span>`:''}${c.e?`<span class="vec" title="${esc(T('element_icon')||'五行圖示')}：${esc(elName?elName(c.e):c.e)}">${orbSVG(orbKey(c),40)}</span>`:''}<span class="vno" title="${esc(c.y)} · #${String(c.i).padStart(5,'0')}"><b>${esc(c.y)}</b> #${String(c.i).padStart(5,'0')}</span></div>
-   <div class="art vart" data-art="${c.i}">${phArt(c)}<span class="rbig rbig-${c.y}">${c.y}</span>${isNew?`<span class="newb">${T('new_card')}</span>`:''}<div class="holo"></div><div class="shine"></div><span class="idn">#${String(c.i).padStart(5,'0')}</span></div>
+   <div class="vnb"><span class="vn">${esc(nm(c))}</span>${c.r?`<span class="vrc" title="${esc(T('race_icon')||'種族圖示')}：${esc(raceName(c.r))}">${raceBadge(c.r,30)}</span>`:''}${c.e?`<span class="vec" title="${esc(T('element_icon')||'五行圖示')}：${esc(elName?elName(c.e):c.e)}">${orbSVG(orbKey(c),40)}</span>`:''}</div>
+   <div class="art vart" data-art="${c.i}">${phArt(c)}<span class="rbig rbig-${c.y}">${c.y}</span>${isNew?`<span class="newb">${T('new_card')}</span>`:''}<div class="holo"></div><div class="shine"></div></div>
    <div class="vtl"><span class="rarity-tag">${c.y}</span><span class="ty">${esc(ty)}</span>${setSym(c.y,30)}</div>
    <div class="vtx">${ls?`<p><span class="lb">${lsLabel(c)}</span>${ls}</p>`:''}${sk?`<p><span class="lb s2">${c.k==='treasure'?t.sk2:t.sk}</span>${sk}</p>`:''}${c.intro?`<div class="vintro" title="${esc(T('card_intro')||'人物介紹')}">${esc(c.intro)}</div>`:''}${c.e?`<span class="vwm">${symSVG(c.e)}</span>`:''}</div>
    <div class="vpt"><span><i>ATK</i><b>${(c.a??0).toLocaleString()}</b></span><em>/</em><span><i>DEF</i><b>${(c.d??0).toLocaleString()}</b></span></div>
-   <div class="vcl">${(c.wiki_url||w)?`<a class="vinfo" href="${esc(c.wiki_url||w)}" target="_blank" rel="noopener" title="${esc(T('card_detail')||'卡片詳情')}" ${lk}>i</a>`:''}<span class="cl"><b>${c.y}</b> · ${String(c.i).padStart(5,'0')}${cred?' · © '+esc(cred):c.wk?`<span data-cred="${c.i}" data-pre=" · © ">${WIMG[c.i]?' · © '+esc(wCred(c)):''}</span>`:''}</span></div></div></div>`;
+   <div class="vcl"><span class="cno">#${String(c.i).padStart(5,'0')}</span><span class="cl">${cred?'· © '+esc(cred):c.wk?`<span data-cred="${c.i}" data-pre="· © ">${WIMG[c.i]?'· © '+esc(wCred(c)):''}</span>`:''}</span>${(c.wiki_url||w)?`<a class="vinfo" href="${esc(c.wiki_url||w)}" target="_blank" rel="noopener" title="${esc(T('card_detail')||'卡片詳情')}" ${lk}>i</a>`:''}</div></div></div>`;
 }
 /* per-rarity entrance: SSR = 金光破符, UR = 七彩法陣, EXR = 黑雷天印 */
 function fx(kind,box){
